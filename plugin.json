@@ -1,0 +1,51 @@
+{
+  "name": "jpn-ryuugaku-toolkit",
+  "version": "1.1.0",
+  "description": "日本大学院研究生／修士课程套磁全流程工具包：调查学校与筛教授（research）、制作单教授调查报告（professor）、撰写初信（email）、写跟进信（follow-up），由 orchestrator 串联成一条流水线。",
+  "license": "MIT",
+  "repository": "https://github.com/lala-lai-is-here/jpn-ryuugaku-toolkit",
+  "entry": "orchestrator/SKILL.md",
+  "skills": [
+    {
+      "name": "orchestrator",
+      "path": "orchestrator/SKILL.md",
+      "role": "总控：决定用哪一段、串联四段、规定交接字段与硬闸门"
+    },
+    {
+      "name": "research",
+      "path": "research/SKILL.md",
+      "role": "调研：查非学位／修士路径，按五维打分筛教授，每校一张优先级表"
+    },
+    {
+      "name": "professor",
+      "path": "professor/SKILL.md",
+      "role": "单教授调查报告：举证招收四态、研究方向、关联与唯一主题、发信时点"
+    },
+    {
+      "name": "email",
+      "path": "email/SKILL.md",
+      "role": "套磁初信（不提案型）P0→P7 撰写流程"
+    },
+    {
+      "name": "follow-up",
+      "path": "follow-up/SKILL.md",
+      "role": "跟进信：无返信提醒、成绩报告、要项公布后的正式联系"
+    }
+  ],
+  "layout": "<skill-name>/SKILL.md，每个 skill 目录自带 references/ 与 scripts/",
+  "dependencies": {
+    "python": [
+      "openpyxl"
+    ]
+  },
+  "keywords": [
+    "japan",
+    "graduate-school",
+    "ryuugaku",
+    "research-student",
+    "professor-screening",
+    "professor-report",
+    "套磁",
+    "研究生"
+  ]
+}

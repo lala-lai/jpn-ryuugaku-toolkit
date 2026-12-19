@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+优先顺序表/
+添付/
+.DS_Store
+.venv/
