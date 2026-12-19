@@ -2,6 +2,8 @@
 
 **面向日本大学院（研究生／修士课程）申请的全流程 Agent Skills 工具包。**
 
+留学套磁一条龙服务！
+
 把「调研教授 → 制作单教授调查报告 → 写套磁初信 → 写跟进信」拆成四个可单独加载的业务 skill，再由一个总控 skill 串成流水线；每一步都带证据闸门与交付标准。
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github)](https://github.com/lala-lai-is-here/jpn-ryuugaku-toolkit)
