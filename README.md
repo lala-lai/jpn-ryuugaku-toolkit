@@ -113,29 +113,29 @@
 
 所有的优先顺序表汇总
 
-![1-优先顺序表-1](assets\1-优先顺序表-1.png)
+![1-优先顺序表-1](assets/1-优先顺序表-1.png)
 
 单个优先顺序表-部分展示
 
 筛选结论
 
-![1-优先顺序表-2](assets\1-优先顺序表-2.png)
+![1-优先顺序表-2](assets/1-优先顺序表-2.png)
 
 教授排序
 
-![1-优先顺序表-3](assets\1-优先顺序表-3.png)
+![1-优先顺序表-3](assets/1-优先顺序表-3.png)
 
 **professor**
 
-![2-调查报告](assets\2-调查报告.png)
+![2-调查报告](assets/2-调查报告.png)
 
 **email**
 
-![3-套磁邮件](assets\3-套磁邮件.png)
+![3-套磁邮件](assets/3-套磁邮件.png)
 
 **follow-up**
 
-![4-follow-up邮件](assets\4-follow-up邮件.png)
+![4-follow-up邮件](assets/4-follow-up邮件.png)
 
 **orchestrator**
 
